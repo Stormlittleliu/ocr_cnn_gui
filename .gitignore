@@ -24,3 +24,6 @@ Thumbs.db
 # Test artifacts
 test_wide_margin.png
 test_processed.png
+
+# Secrets
+.gh_token
