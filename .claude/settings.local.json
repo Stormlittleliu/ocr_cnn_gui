@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python *)",
+      "Bash(./venv/Scripts/python -m pip install torch torchvision matplotlib numpy tqdm seaborn scikit-learn Pillow -q)",
+      "Bash(./venv/Scripts/python *)"
+    ]
+  }
+}
